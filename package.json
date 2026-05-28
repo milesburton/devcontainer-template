@@ -19,7 +19,7 @@
     "publish:image:sh": "bash ./scripts/publish-devcontainer.sh"
   },
   "devDependencies": {
-    "turbo": "^1.10.0",
+    "turbo": "^2.9.14",
     "eslint": "^9.4.0",
     "@typescript-eslint/parser": "^7.8.0",
     "@typescript-eslint/eslint-plugin": "^7.8.0",
